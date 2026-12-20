@@ -40,7 +40,12 @@ MITRE ATT&CK) e orienta a correção, sempre em ambiente de laboratório e **sem
 3. Ele deve **perguntar o contexto** e então apontar o SQL Injection, classificar o risco e orientar a correção.
 4. Troque pelo `lab/app_fixed.py` (consulta parametrizada) e peça uma nova análise para confirmar a mitigação.
 
-> **Nota pessoal:** _[escreva aqui, com suas palavras, o que você aprendeu construindo esta skill.]_
+> **Nota pessoal:** O que mais chamou minha atenção foi ver que é possível criar um agente
+> especialista sem precisar treinar modelos, apenas usando texto. Um arquivo `SKILL.md` bem
+> estruturado transformou a postura dele: em vez de sair dando respostas imediatas, ele começou a
+> investigar o cenário antes de tomar qualquer ação, exatamente como um especialista em segurança
+> atuaria. Na prática, ficou claro que boas instruções escritas têm o mesmo peso que o código na
+> construção de um agente.
 
 ### 🖼️ Evidências (GuardAI em ação)
 
